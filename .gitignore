@@ -1,0 +1,9 @@
+downloads/
+*.zip
+*.part
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.idea/

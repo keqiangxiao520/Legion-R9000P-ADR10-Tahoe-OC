@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "generated": "2026-12-17",
+  "notes": [
+    "此清单只记录本机验证版本对应的上游下载地址和 SHA-256，仓库本身不分发这些文件。",
+    "标记 redistributable=false 的文件含受版权保护的二进制，请仅从上游下载并在自己机器上使用。",
+    "下载结果可能随上游重新发布而变化；脚本会严格校验 SHA-256，不匹配时不会使用该文件。"
+  ],
+  "items": [
+    {
+      "id": "airport_rtw89_0.8.0",
+      "name": "AirPort_RTW89",
+      "version": "0.8.0 (v0.8.0-BETA)",
+      "filename": "AirPort_RTW89-0.8.0.zip",
+      "url": "https://github.com/FranciumOS-org/AirPort_RTW89/releases/download/v0.8.0-BETA/AirPort_RTW89-0.8.0.zip",
+      "sha256": "4660ca97301f23fc40654d93bee4aaf2605b743a964a46e3091b3a798bdade5c",
+      "required": true,
+      "redistributable": true,
+      "notes": "核心无线驱动，包含 AirPort_RTW89.kext、AirPortRTW89Front 前端和 OwlyAirLinkBridge 插件。"
+    },
+    {
+      "id": "airport_rtw89_tools_0.8.0",
+      "name": "AirPort_RTW89 tools",
+      "version": "0.8.0",
+      "filename": "AirPort_RTW89-0.8.0-tools.zip",
+      "url": "https://github.com/FranciumOS-org/AirPort_RTW89/releases/download/v0.8.0-BETA/AirPort_RTW89-0.8.0-tools.zip",
+      "sha256": "3cc82cd351840139c95aa90e5148f7a442b53b1a8db2660ed87ce297663ed39d",
+      "required": false,
+      "redistributable": true,
+      "notes": "可选，含日志收集和诊断工具。"
+    },
+    {
+      "id": "oclp_ioskywalkfamily_1.2.0",
+      "name": "IOSkywalkFamily",
+      "version": "OCLP payload v1.2.0",
+      "filename": "IOSkywalkFamily-v1.2.0.zip",
+      "url": "https://github.com/dortania/OpenCore-Legacy-Patcher/raw/d9604c36a432eaf243ea18659ff4d208187452d7/payloads/Kexts/Wifi/IOSkywalkFamily-v1.2.0.zip",
+      "sha256": "1e12b7ef42f55b39ea54ada97b46331220668b2c48a28656e9875c5145fe2479",
+      "required": true,
+      "redistributable": false,
+      "notes": "由上游 OCLP payload 提供；苹果版权组件，仓库不分发。"
+    },
+    {
+      "id": "oclp_io80211familylegacy_1.0.0",
+      "name": "IO80211FamilyLegacy",
+      "version": "OCLP payload v1.0.0",
+      "filename": "IO80211FamilyLegacy-v1.0.0.zip",
+      "url": "https://github.com/dortania/OpenCore-Legacy-Patcher/raw/d9604c36a432eaf243ea18659ff4d208187452d7/payloads/Kexts/Wifi/IO80211FamilyLegacy-v1.0.0.zip",
+      "sha256": "e681dcc76a2cd2cea4b0ad5f27a3c816055fde3cdccd890dd10a3e2c84e96d93",
+      "required": true,
+      "redistributable": false,
+      "notes": "由上游 OCLP payload 提供；含 AirPortBrcmNIC.kext，需按文档移除以避免匹配问题。"
+    },
+    {
+      "id": "oclp_amfipass_1.4.1",
+      "name": "AMFIPass",
+      "version": "1.4.1",
+      "filename": "AMFIPass-v1.4.1-RELEASE.zip",
+      "url": "https://github.com/dortania/OpenCore-Legacy-Patcher/raw/d9604c36a432eaf243ea18659ff4d208187452d7/payloads/Kexts/Acidanthera/AMFIPass-v1.4.1-RELEASE.zip",
+      "sha256": "07b266145906db41f4b13a7938fbb173ea28888cc1fa65f84417f8820adc961e",
+      "required": true,
+      "redistributable": true,
+      "notes": "OCLP 打包的 AMFIPass 1.4.1。"
+    },
+    {
+      "id": "lucy_rtl8125_1.2.3",
+      "name": "LucyRTL8125Ethernet",
+      "version": "1.2.3",
+      "filename": "LucyRTL8125Ethernet-1.2.300.zip",
+      "url": "https://github.com/Mieze/LucyRTL8125Ethernet/releases/download/v.1.2.3/LucyRTL8125Ethernet-1.2.300.zip",
+      "sha256": "89ef03362baadba546418ade9614edc0469ae2483ea5380c0dcfb04941201521",
+      "required": true,
+      "redistributable": true,
+      "notes": "本机验证的有线网卡驱动版本；上游目前已有更新版本，未重新验证。"
+    },
+    {
+      "id": "opencore_1.0.9_debug",
+      "name": "OpenCore",
+      "version": "1.0.9 DEBUG (Dortania build 963025f)",
+      "filename": "OpenCore-1.0.9-DEBUG.zip",
+      "url": "https://github.com/dortania/build-repo/releases/download/OpenCorePkg-963025f/OpenCore-1.0.9-DEBUG.zip",
+      "sha256": "4a35bc9409d4bbacb7a9e72127be6cc4c677b22a0399a4c430e21460e65df886",
+      "required": false,
+      "redistributable": true,
+      "notes": "本机 OpenCore.efi 与此包内 X64/EFI/OC/OpenCore.efi 逐字节一致；也用于取得 ocvalidate.exe。"
+    }
+  ]
+}
